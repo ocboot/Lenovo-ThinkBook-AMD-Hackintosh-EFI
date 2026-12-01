@@ -1,0 +1,29 @@
+{
+  "repo": "Lenovo-ThinkBook-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "Lenovo ThinkBook AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo ThinkBook AMD (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "lenovo",
+    "thinkbook"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/Lenovo/ThinkBook/14 G3 ACL 2021",
+      "slug": "lenovo-thinkbook-14-g3-acl-efi",
+      "title_en": "Lenovo ThinkBook 14 G3 ACL",
+      "folder": "Lenovo-ThinkBook-14-G3-ACL",
+      "version": "1.0.8"
+    }
+  ]
+}
