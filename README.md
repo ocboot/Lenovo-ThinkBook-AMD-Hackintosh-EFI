@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Lenovo ThinkBook 14 G3 ACL** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkBook-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkBook-14-G3-ACL-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkbook-14-g3-acl-efi/)
+- **Lenovo ThinkBook 14 G3 ACL** — [EFI Download](https://github.com/ocboot/Lenovo-ThinkBook-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-ThinkBook-14-G3-ACL-EFI.7z) · [Details](https://ocboot.com/lenovo-thinkbook-14-g3-acl-hackintosh-efi/)
 
 ## Installation Guide
 
